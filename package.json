@@ -1,0 +1,12 @@
+{
+  "name": "m1-modern-js-lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
